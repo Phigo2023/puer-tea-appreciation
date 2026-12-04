@@ -86,6 +86,8 @@ git clone https://github.com/phigo2023/puer-tea-appreciation.git \
 
 ## 许可
 
-内容为对上述著作方法论的整理与转述，仅供学习与交流参考。原书文字、图档版权归原作者与出版方所有。如需商用或再分发，请自行核实授权。
+本项目（文字整理、结构编排、流程设计与图标）采用 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hans) 许可：可自由共享与改编，须署名且不得用于商业目的。详见 [LICENSE](LICENSE)。
 
-图标与文字整理由 phigo2023 维护。
+**不在授权范围**：所参考著作的原书文字、图档与版式，国家标准文本，以及 `assets/图档库/` 下由第三方提供的照片素材，权利均归各自权利人所有。
+
+图标与文字整理由 Phigo2023 维护。
